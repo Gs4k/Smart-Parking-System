@@ -56,3 +56,6 @@ Hubungkan ESP A dan ESP B ke sumber daya. Pastikan keduanya terhubung ke jaringa
 Buka Dashboard:
 
 Buka browser dan akses alamat: http://localhost/smartparking/
+
+Link video pengetesan:
+https://drive.google.com/file/d/1y6fVnR1y7h2kW1NSd-ilt38AZB6rtzUt/view?usp=drive_link
